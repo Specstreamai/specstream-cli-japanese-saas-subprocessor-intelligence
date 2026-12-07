@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Overwolf,overwolf.com,Freshdesk,Support and Messaging,Global,High Authority Companies,OpenResty,Akamai,Global Trust Disclosed,listed,https://legal.overwolf.com/ko/docs/overwolf/third-party-sub-processors/
+Overwolf,overwolf.com,Comeet,Cloud Infrastructure,Global,High Authority Companies,OpenResty,Akamai,EU DORA Critical ICT,listed,https://legal.overwolf.com/ko/docs/overwolf/third-party-sub-processors/
+ParentSquare,parentsquare.com,Northpass,Cloud Infrastructure,https://www.gainsight.com/policy/privacy,High Authority Companies,Nginx,Amazon Web Services,EU DORA Critical ICT,listed,https://trust.parentsquare.com/subprocessors
+Prerender,prerender.io,Ariba,Payments and Billing,"Palo Alto, California",High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.prerender.io/subprocessors
+Prerender,prerender.io,ElevenLabs,Meeting and Voice AI,"New York, New York",High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.prerender.io/subprocessors
+RevenueCat,revenuecat.com,Anthropic,AI and LLM,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.revenuecat.com/subprocessors
+Sendspark,sendspark.com,OpenAI,AI and LLM,United States,High Authority Companies,Google Cloud,Cloudflare,Global Trust Disclosed,listed,https://www.sendspark.com/subprocessors
+Sendspark,sendspark.com,Salesforce,CRM and Sales,United States,High Authority Companies,Google Cloud,Cloudflare,Global Trust Disclosed,listed,https://www.sendspark.com/subprocessors
+Sigma Computing,sigmacomputing.com,HubSpot,CRM and Sales,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.sigmacomputing.com/legal/subprocessors
+Sigma Computing,sigmacomputing.com,Sentry,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.sigmacomputing.com/legal/subprocessors
+Sigma Computing,sigmacomputing.com,Snowflake,Data Warehouse,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.sigmacomputing.com/legal/subprocessors
+Starburst,starburst.io,Stripe,Payments and Billing,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://docs.starburst.io/security/subprocessors.html
+StudioBinder Inc.,studiobinder.com,Stripe,Payments and Billing,Global,High Authority Companies,Studiobinder,Amazon Web Services,Global Trust Disclosed,listed,https://trust.studiobinder.com/subprocessors
+UniConsent,uniconsent.com,DigitalOcean,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.uniconsent.com/dpa-subprocessors
+Vectorworks,vectorworks.net,1Password,Auth and Security,Canada,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.vectorworks.net/en-US/privacy/subprocessor
+Vectorworks,vectorworks.net,Revenera,Legal and Compliance,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.vectorworks.net/en-US/privacy/subprocessor
+Web Hosting Hub,webhostinghub.com,Google,Analytics and Observability,United States,High Authority Companies,Nginx,Anthropic,Global Trust Disclosed,listed,https://www.webhostinghub.com/sub-processors-list
+Web Hosting Hub,webhostinghub.com,Impact Radius,CRM and Sales,United States,High Authority Companies,Nginx,Anthropic,Global Trust Disclosed,listed,https://www.webhostinghub.com/sub-processors-list
+Web Hosting Hub,webhostinghub.com,PartnerStack,Payments and Billing,Canada,High Authority Companies,Nginx,Anthropic,Global Trust Disclosed,listed,https://www.webhostinghub.com/sub-processors-list
+Whatfix,whatfix.com,Infobeans,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Microsoft Azure,EU DORA Critical ICT,listed,https://whatfix.com/support/whatfix-sub-processors/
+Whatfix,whatfix.com,Anthropic,AI and LLM,Global,High Authority Companies,Cloudflare,Microsoft Azure,Global Trust Disclosed,listed,https://whatfix.com/support/whatfix-sub-processors/
+Xola,xola.com,Zoom,Meeting and Voice AI,Global,High Authority Companies,Flywheel,Amazon Web Services,Global Trust Disclosed,listed,https://www.xola.com/subprocessors
+Zulip,zulip.com,Amazon Web Services,Cloud Infrastructure,Global,High Authority Companies,Nginx,Amazon Web Services,EU DORA Critical ICT,listed,https://scverse.zulip.com/policies/subprocessors
+Denodo,denodo.com,Anthropic,AI and LLM,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.denodo.com/en/page/denodo-authorised-sub-processors
+Quantum Metric,quantummetric.com,OpenAI,AI and LLM,United States,High Authority Companies,Vercel,Anthropic,Global Trust Disclosed,listed,https://www.quantummetric.com/legal/subprocessors
+ch aviation,ch-aviation.com,Snowflake,Data Warehouse,Global,High Authority Companies,Apache,Amazon Web Services,EU DORA Critical ICT,listed,https://www.ch-aviation.com/subprocessors
+ch aviation,ch-aviation.com,Sentry,Analytics and Observability,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.ch-aviation.com/subprocessors
+ch aviation,ch-aviation.com,GitLab,DevTools and CI,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.ch-aviation.com/subprocessors
+Gainsight Software,gainsight.com,Google,Cloud Infrastructure,India,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.gainsight.com/policy/sub-processors/
+Gainsight Software,gainsight.com,Twilio,Support and Messaging,India,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.gainsight.com/policy/sub-processors/
+Gainsight Software,gainsight.com,New Relic,Analytics and Observability,India,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.gainsight.com/policy/sub-processors/
+Gainsight Software,gainsight.com,SumoLogic,Analytics and Observability,India,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.gainsight.com/policy/sub-processors/
+Bonboarding,bonboarding.com,Stripe,Payments and Billing,European Union,High Authority Companies,Cloudflare,Cloudflare,EU DORA Regulated,listed,https://bonboarding.com/es/legal/subprocessors/
+Bonboarding,bonboarding.com,Crisp,Support and Messaging,European Union,High Authority Companies,Cloudflare,Cloudflare,EU DORA Regulated,listed,https://bonboarding.com/es/legal/subprocessors/
+Ablebits,ablebits.com,Amazon Web Services,Cloud Infrastructure,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.ablebits.com/docs/shared-templates-sub-processors/
+AdOpt,goadopt.io,Amazon Web Services,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://goadopt.io/support/faq-perguntas-frequentes/outros/lista-de-suboperadores-de-dados-da-adopt/
+AdOpt,goadopt.io,ChartMogul,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://goadopt.io/support/faq-perguntas-frequentes/outros/lista-de-suboperadores-de-dados-da-adopt/
+AdOpt,goadopt.io,Hotjar,Analytics and Observability,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://goadopt.io/support/faq-perguntas-frequentes/outros/lista-de-suboperadores-de-dados-da-adopt/
+Alation,alation.com,Skilljar,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.alation.com/legal/subprocessors-/
+Bark,bark.us,Google,Cloud Infrastructure,Global,High Authority Companies,Apache,Amazon Web Services,EU DORA Critical ICT,listed,https://www.bark.us/privacy-subprocessors/
+Bark,bark.us,Iterable,Email and Marketing,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.bark.us/privacy-subprocessors/
+Bark,bark.us,Twilio,Support and Messaging,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.bark.us/privacy-subprocessors/
+Bark,bark.us,SendGrid,Email and Marketing,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.bark.us/privacy-subprocessors/
+Clay,clay.com,ClickHouse,Data Warehouse,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://trust.clay.com/subprocessors
+CyStack,cystack.net,GitHub,DevTools and CI,Global,High Authority Companies,Cloudflare,Cloudflare,Global Trust Disclosed,listed,https://trust.cystack.net/subprocessors
+Dubsado,dubsado.com,Amazon Web Services,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.dubsado.com/legal/sub-processors
+Dubsado,dubsado.com,Cloudspot,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.dubsado.com/legal/sub-processors
+Dubsado,dubsado.com,Meta,Email and Marketing,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.dubsado.com/legal/sub-processors
+Edmentum,edmentum.com,HiLink,Cloud Infrastructure,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.edmentum.com/subprocessors
+Edmentum,edmentum.com,Microsoft Teams,Support and Messaging,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.edmentum.com/subprocessors
